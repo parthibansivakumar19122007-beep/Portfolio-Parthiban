@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
-import { FaLinkedin, FaGithub, FaBars, FaXmark } from "react-icons/fa6";
+import { FaLinkedin, FaGithub, FaEnvelope, FaBars, FaXmark } from "react-icons/fa6";
+import profileImg from "../assets/profile.jpg";
 
 const navItems = [
   { label: "Home", href: "#home" },
@@ -43,10 +44,12 @@ function Navbar() {
       }}
     >
       <nav className="navbar" style={{ background: "transparent", backgroundColor: "transparent" }}>
-        <a href="#home" className="logo" aria-label="Parthiban Portfolio">
-          <span className="logo-badge">PS</span>
+        <a href="#home" className="logo" aria-label="PARTHIBAN S Portfolio">
+          <div className="logo-avatar-wrapper">
+            <img src={profileImg} alt="PARTHIBAN S" className="logo-avatar" />
+          </div>
           <span className="logo-title">
-            Parthiban<span className="logo-dot">.</span>
+            PARTHIBAN S<span className="logo-dot">.</span>
           </span>
         </a>
 
@@ -68,6 +71,13 @@ function Navbar() {
 
           <div className="nav-mobile-socials">
             <a
+              href="mailto:parthibansivakumar19122007@gmail.com"
+              aria-label="Send Email"
+              title="parthibansivakumar19122007@gmail.com"
+            >
+              <FaEnvelope />
+            </a>
+            <a
               href="https://github.com/parthibansivakumar19122007-beep"
               target="_blank"
               rel="noreferrer"
@@ -88,6 +98,14 @@ function Navbar() {
 
         <div className="nav-right">
           <div className="nav-social-icons">
+            <a
+              href="mailto:parthibansivakumar19122007@gmail.com"
+              aria-label="Send Email"
+              className="nav-icon-link"
+              title="parthibansivakumar19122007@gmail.com"
+            >
+              <FaEnvelope />
+            </a>
             <a
               href="https://github.com/parthibansivakumar19122007-beep"
               target="_blank"

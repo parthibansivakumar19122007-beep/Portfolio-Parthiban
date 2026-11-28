@@ -7,11 +7,11 @@ const projects = [
     link: "https://github.com/parthibansivakumar19122007-beep/aiml-attendence-1",
   },
   {
-    title: "Personal Portfolio",
+    title: "Hostel Outpass Management System",
     description:
-      "A responsive website showcasing my introduction, technical skills, and development projects.",
-    technologies: ["React", "Vite", "CSS"],
-    link: "https://github.com/parthibansivakumar19122007-beep/Portfolio-Parthiban",
+      "A smart digital hostel outpass management system that automates student outpass requests, multi-level approval workflows, parent notifications, and security gate verification.",
+    technologies: ["Python", "Flask", "MySQL", "REST API"],
+    link: "https://github.com/parthibansivakumar19122007-beep/Hostel_Outpass",
   },
 ];
 
@@ -40,7 +40,7 @@ function Projects() {
             <a
               href={project.link}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="project-link"
             >
               View Project ↗

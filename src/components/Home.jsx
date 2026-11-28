@@ -51,6 +51,12 @@ function Home() {
 
           <div className="social-links">
             <a
+              href="mailto:parthibansivakumar19122007@gmail.com"
+              title="parthibansivakumar19122007@gmail.com"
+            >
+              Email ↗
+            </a>
+            <a
               href="https://github.com/parthibansivakumar19122007-beep"
               target="_blank"
               rel="noreferrer"
